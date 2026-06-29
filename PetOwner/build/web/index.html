@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" class="no-js">
+    <head> 
+        <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+        <script src="js/js2.js"></script>
+        <link rel="stylesheet" href="css/cssExamples.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+
+    </head>
+    <body>
+        <h2>Pet Owner</h2> 
+
+
+        <div class="row">
+
+
+            <div class="column column1Width" id="choices" style="background-color:#ADD8E6;">           
+                <!--
+                <button  class="button" onclick="initDB()">Initialize Database</button>
+                <button  class="button" onclick="deleteDB()">Delete Database</button>    -->
+                <br><br>
+                See the account of a pet owner <br><br>
+                <form id="loginForm" name="loginForm" onsubmit='getUser();return false;'>
+                    <label for="username">username:</label><br>
+                    <input type="text"  id="username" name="username" required><br>
+                    <label for="password">password:</label><br>
+                    <input type="password"  name="password" id="password" required><br>
+                    <input type="submit" class="button" value="Login">
+                </form>
+                <form action="register.html">
+                    <input type="submit" class="button" value="Register">
+                </form>
+                <form id="logoutForm" name="logoutForm" onsubmit='logoutUser();return false;'>
+                <input type="submit" id="logout" class="button" value="Logout">
+                </form>
+                <div id="output"></div>
+            </div>
+            <div class="column column2Width" id="output" style="background-color:#fffff0;">
+                <h2>Output</h2>
+                <div id="output"></div>
+                
+                <div id="ajaxContent"></div><br>
+                <div id="ajaxContent2"></div><br>
+                <div id="ajaxContent3"></div><br>
+                
+                
+<!--             <div id="changeValues">
+                <input type="text"  id="password2" name="password2" placeholder="password"><br>
+                <input type="text"  id="firstname2" name="firstname2" placeholder="firstname"><br>
+                <input type="text"  id="lastname2" name="lastname2" placeholder="lastname"><br>
+                <input type="date"  id="birthdate2" name="birthdate2" placeholder="birthdate"><br>
+                <fieldset>
+                        <legend>Gender:</legend>
+
+                        <input type="radio" id="male2" name="gender2" value="male" />
+                        <label for="male2">Male</label>
+
+                        <input type="radio" id="female2" name="gender2" value="female" />
+                        <label for="female2">Female</label>
+
+                        <input type="radio" id="other2" name="gender2" value="other" />
+                        <label for="other2">Other</label>
+                </fieldset><br>
+                <input type="text"  id="job2" name="job2" placeholder="job"><br>
+                <input type="text"  id="address2" name="address2" placeholder="address"><br>
+                <input type="text"  id="telephone2" name="telephone2" placeholder="telephone"><br>
+                <input type="text"  id="personalpage2" name="personalpage2" placeholder="personalpage"><br>
+                <fieldset>
+                        <legend>Property:</legend>
+
+                        <input type="radio" id="outside2" name="property2" value="outside" />
+                        <label for="outside2">Outside</label>
+
+                        <input type="radio" id="inside2" name="property2" value="inside" />
+                        <label for="inside2">Inside</label>
+
+                        <input type="radio" id="both2" name="property2" value="both" />
+                        <label for="both2">Both</label>
+                </fieldset><br>
+                <input type="text"  id="propertydescription2" name="propertydescription2" placeholder="propertydescription"><br>
+                <input type="text"  id="catprice2" name="catprice2" placeholder="catprice"><br>
+                <input type="text"  id="dogprice2" name="dogprice2" placeholder="dogprice"><br><br>
+                <button onClick="changeValue()">Change</button>
+             </div>-->
+            </div>
+            
+            
+        </div>
+        <br>
+
+    </body>
+
+</html>
+

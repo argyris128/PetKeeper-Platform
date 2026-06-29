@@ -1,0 +1,11 @@
+form {
+	font-size: 25px;
+}
+fieldset {
+	width: 300px;
+}
+#petKeeperDiv {
+	border-left: 4mm ridge rgba(21, 169, 229, .6);
+	padding-left: 7px;
+	height: 320px;
+}
